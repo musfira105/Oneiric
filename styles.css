@@ -1,0 +1,51 @@
+body {
+    background-color: #11152B;
+    padding: 25px;
+    color: #F2EFFA;
+}
+
+.title {
+    color: #A99BEF;
+}
+
+h1 {
+    font-size: 64px;
+    letter-spacing: 8px;
+    font-weight: 300;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px #A99BEF;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #D8D4F5;
+}
+
+p {
+    font-size: 20px;
+}
+
+section {
+    background-color: #393780;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 35px 0;
+    box-shadow: 0 8px 25px rgba(113, 171, 218, 0.15);
+}
+
+section h2 {
+    color: #141517ee;
+    font-size: 30px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 20px #c0c9ea;
+}
+
+section p {
+    color: #4bf6e8;
+    font-size: 16px;
+    line-height: 1.9;
+    letter-spacing: 0.3px;
+    text-shadow: 0 0 20px #f2deec;
+}
